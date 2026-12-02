@@ -100,7 +100,7 @@ I'm always interested in connecting with people, exploring opportunities, sharin
 - **Portfolio:** [sammanshrestha01.com.np](https://sammanshrestha01.com.np)
 - **GitHub:** [@Samman-Shrestha](https://github.com/Samman-Shrestha)
 - **Instagram:** [@samman.8331](https://instagram.com/samman.8331)
-- **YouTube:** [SR Shrestha](https://youtube.com/@SRShrestha)
+- **YouTube:** [SR Shrestha](https://www.youtube.com/@samman.8331)
 
 ---
 
