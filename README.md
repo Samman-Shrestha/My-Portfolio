@@ -11,29 +11,27 @@
 
 ## 👋 About the Project
 
-Welcome to my personal portfolio repository!
+Welcome to my personal portfolio website repository!
 
-This project represents my digital identity and professional journey in technology. It is designed to showcase my background, technical skills, projects, experiences, achievements, and interests in one place.
+This project represents my digital identity and professional journey in technology, music, events, content and social activist. It is designed to showcase my background, technical skills, projects, experiences, achievements and interests all in one place.
 
-Beyond being a personal website, this portfolio serves as an evolving platform to document my learning journey, share my work, and connect with people across the technology and creative communities.
+Beyond being a personal website, this portfolio serves as an evolving platform to document my learning journey, share my work and connect with people across the technology and creative communities.
 
 🌍 **Live Website:** [sammanshrestha01.com.np](https://sammanshrestha01.com.np)
 
 ## ✨ Features
 
 - **Personal Introduction:** An overview of who I am and what I do.
-- **About Me:** My background, interests, and professional journey.
-- **Technical Skills:** Technologies, programming languages, and tools I work with.
+- **About Me:** My background, interests and professional journey.
+- **Technical Skills:** Technologies, programming languages and tools I work with.
 - **Projects:** A showcase of my development work and experiments.
-- **Experience & Achievements:** My professional, academic, and extracurricular journey.
+- **Experience & Achievements:** My professional, academic and extracurricular journey.
 - **Contact & Social Links:** Ways to connect and collaborate.
 
 ## 🛠️ Technology Stack
 
-<!-- Update this section to reflect the technologies actually used in the project -->
-
-- **Frontend:** [HTML, CSS, JavaScript, etc.]
-- **Styling:** [CSS, Bootstrap, Tailwind CSS, etc.]
+- **Frontend:** [HTML, CSS, JavaScript]
+- **Styling:** [CSS, Bootstrap, Tailwind CSS]
 - **Libraries & Frameworks:** N/A
 - **Hosting:** Cloudflare
 - **Domain Management:** Cloudflare DNS
@@ -51,8 +49,6 @@ My-Portfolio/
 ├── README.md           # Project documentation
 └── ...                 # Other project files
 ```
-
-*Note: Update this structure to match the actual repository.*
 
 ## 🚀 Getting Started
 
@@ -74,23 +70,12 @@ cd My-Portfolio
 
 Open `index.html` in your browser.
 
-If your project uses a development framework, follow its corresponding setup instructions instead.
-
-## 🌍 Deployment
-
-The portfolio is hosted using **GitHub Pages** and connected to my custom domain through Cloudflare DNS.
-
-- **Source Code:** GitHub Repository
-- **Hosting:** GitHub Pages
-- **Custom Domain:** sammanshrestha01.com.np
-- **DNS Management:** Cloudflare
-
 ## 🎯 Project Goals
 
 - Build and maintain a professional digital presence.
 - Showcase practical projects and technical capabilities.
 - Document my continuous learning and development.
-- Connect with developers, organizations, and potential collaborators.
+- Connect with developers, organizations and potential collaborators.
 - Continuously improve my web development and design skills.
 
 ## 📬 Connect With Me
