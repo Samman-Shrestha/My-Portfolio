@@ -3,7 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Samman Shrestha</title>
+<title>Samman Shrestha — Musician, Developer, Organizer</title>
+<meta name="description" content="Portfolio of Samman Shrestha: musician, QA engineer, founder and civic organizer based in Kathmandu, Nepal.">
+<meta name="theme-color" content="#090909">
+<meta property="og:title" content="Samman Shrestha">
+<meta property="og:description" content="One person. Many worlds. Musician, developer, event manager, entrepreneur, creator.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.sammanshrestha01.com.np/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://api.fontshare.com">
 <link href="https://api.fontshare.com/v2/css?f[]=clash-display@600,700&f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Caveat:wght@600&display=swap">
@@ -20,7 +28,7 @@
         </svg>
         <span class="logo-name">SAMMAN<br>SHRESTHA</span>
       </a>
-      <ul class="nav-links">
+      <ul class="nav-links" id="navLinks">
         <li><a href="#worlds" class="active">Home</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#journey">Journey</a></li>
@@ -30,6 +38,7 @@
         <li><a href="#contact">Contact</a></li>
       </ul>
       <a href="#contact" class="nav-cta">Let's Connect ↗</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
     </div>
   </nav>
 
@@ -52,22 +61,13 @@
 
   <!-- HERO: 7 WORLD SHARDS -->
   <section class="hero" id="worlds">
-    <div class="intro-overlay" id="introOverlay">
-      <!-- <p class="intro-line" data-role="Leader">I lead communities.</p>
-      <p class="intro-line" data-role="Musician">I create emotions.</p>
-      <p class="intro-line" data-role="Developer">I solve problems.</p>
-      <p class="intro-line" data-role="Event Manager">I create experiences.</p>
-      <p class="intro-line" data-role="Entrepreneur">I build ideas.</p>
-      <p class="intro-line" data-role="Creator">I tell stories.</p>
-      <p class="intro-line" data-role="Social Impact">I create change.</p> -->
-    </div>
 
     <div class="shard-grid" id="shardGrid">
 
-      <div class="shard" data-world="music" style="background-image:url('assets/images/music-placeholder.jpg')">
+      <div class="shard" tabindex="0" data-world="music" style="background-image:url('assets/images/music-placeholder.jpg')">
         <div class="shard-overlay"></div>
         <div class="shard-card">
-          <span class="shard-icon-badge"><span class="shard-icon">🎤</span></span>
+          <span class="shard-icon-badge"><span class="shard-icon" aria-hidden="true">🎤</span></span>
           <h3>Musician</h3>
           <p class="shard-tagline">Learning Newari Baja, creating emotion through sound.</p>
           <div class="shard-details">
@@ -77,10 +77,10 @@
         </div>
       </div>
 
-      <div class="shard" data-world="model" style="background-image:url('assets/images/model-placeholder.jpg')">
+      <div class="shard" tabindex="0" data-world="model" style="background-image:url('assets/images/model-placeholder.jpg')">
         <div class="shard-overlay"></div>
         <div class="shard-card">
-          <span class="shard-icon-badge"><span class="shard-icon">📸</span></span>
+          <span class="shard-icon-badge"><span class="shard-icon" aria-hidden="true">📸</span></span>
           <h3>Model</h3>
           <p class="shard-tagline">Presence in front of the lens.</p>
           <div class="shard-details">
@@ -90,10 +90,10 @@
         </div>
       </div>
 
-      <div class="shard" data-world="developer" style="background-image:url('assets/images/developer-placeholder.jpg')">
+      <div class="shard" tabindex="0" data-world="developer" style="background-image:url('assets/images/developer-placeholder.jpg')">
         <div class="shard-overlay"></div>
         <div class="shard-card">
-          <span class="shard-icon-badge"><span class="shard-icon">💻</span></span>
+          <span class="shard-icon-badge"><span class="shard-icon" aria-hidden="true">💻</span></span>
           <h3>Developer</h3>
           <p class="shard-tagline">QA by trade, builder by habit.</p>
           <div class="shard-details">
@@ -103,10 +103,10 @@
         </div>
       </div>
 
-      <div class="shard" data-world="events" style="background-image:url('assets/images/events-placeholder.jpg')">
+      <div class="shard" tabindex="0" data-world="events" style="background-image:url('assets/images/events-placeholder.jpg')">
         <div class="shard-overlay"></div>
         <div class="shard-card">
-          <span class="shard-icon-badge"><span class="shard-icon">🎪</span></span>
+          <span class="shard-icon-badge"><span class="shard-icon" aria-hidden="true">🎪</span></span>
           <h3>Event Manager</h3>
           <p class="shard-tagline">Turning logistics into experiences.</p>
           <div class="shard-details">
@@ -116,10 +116,10 @@
         </div>
       </div>
 
-      <div class="shard" data-world="entrepreneur" style="background-image:url('assets/images/entrepreneur-placeholder.jpg')">
+      <div class="shard" tabindex="0" data-world="entrepreneur" style="background-image:url('assets/images/entrepreneur-placeholder.jpg')">
         <div class="shard-overlay"></div>
         <div class="shard-card">
-          <span class="shard-icon-badge"><span class="shard-icon">🚀</span></span>
+          <span class="shard-icon-badge"><span class="shard-icon" aria-hidden="true">🚀</span></span>
           <h3>Entrepreneur</h3>
           <p class="shard-tagline">Building LokaLink — hyperlocal, by design.</p>
           <div class="shard-details">
@@ -129,10 +129,10 @@
         </div>
       </div>
 
-      <div class="shard" data-world="content" style="background-image:url('assets/images/content-placeholder.jpg')">
+      <div class="shard" tabindex="0" data-world="content" style="background-image:url('assets/images/content-placeholder.jpg')">
         <div class="shard-overlay"></div>
         <div class="shard-card">
-          <span class="shard-icon-badge"><span class="shard-icon">🎬</span></span>
+          <span class="shard-icon-badge"><span class="shard-icon" aria-hidden="true">🎬</span></span>
           <h3>Content Creator</h3>
           <p class="shard-tagline">Shaping stories, frame by frame.</p>
           <div class="shard-details">
@@ -142,10 +142,10 @@
         </div>
       </div>
 
-      <div class="shard" data-world="impact" style="background-image:url('assets/images/impact-placeholder.jpg')">
+      <div class="shard" tabindex="0" data-world="impact" style="background-image:url('assets/images/impact-placeholder.jpg')">
         <div class="shard-overlay"></div>
         <div class="shard-card">
-          <span class="shard-icon-badge"><span class="shard-icon">🤝</span></span>
+          <span class="shard-icon-badge"><span class="shard-icon" aria-hidden="true">🤝</span></span>
           <h3>Social Impact</h3>
           <p class="shard-tagline">Civic action across Kathmandu.</p>
           <div class="shard-details">
@@ -210,6 +210,6 @@
     </div>
   </section>
 
-  <script src="js/script.js"></script>
+  <script src="js/script.js" defer></script>
 </body>
 </html>

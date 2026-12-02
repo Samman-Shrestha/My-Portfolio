@@ -1,53 +1,47 @@
-// ===== NAVBAR SCROLL STATE =====
+// ===== NAVBAR: scroll state + mobile menu =====
 const navbar = document.getElementById('navbar');
-window.addEventListener('scroll', () => {
-  if (window.scrollY > 40) {
-    navbar.classList.add('scrolled');
-  } else {
-    navbar.classList.remove('scrolled');
-  }
-});
+const navToggle = document.getElementById('navToggle');
 
-// ===== INTRO SEQUENCE (Phase 1: simple fade cycle) =====
-const overlay = document.getElementById('introOverlay');
-const lines = document.querySelectorAll('.intro-line');
-const heroTitle = document.getElementById('heroTitle');
+const onScroll = () => navbar.classList.toggle('scrolled', window.scrollY > 40);
+window.addEventListener('scroll', onScroll, { passive: true });
+onScroll();
 
-heroTitle.style.opacity = '0';
-heroTitle.style.transform = 'translateY(20px)';
-heroTitle.style.transition = 'opacity 1s ease, transform 1s ease';
+const setMenu = (open) => {
+  navbar.classList.toggle('menu-open', open);
+  navToggle.setAttribute('aria-expanded', String(open));
+};
+navToggle.addEventListener('click', () => setMenu(!navbar.classList.contains('menu-open')));
+document.querySelectorAll('.nav-links a').forEach((a) => a.addEventListener('click', () => setMenu(false)));
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setMenu(false); });
 
-let delay = 300;
-const stepTime = 750;
+// ===== SHARDS: whole card clickable; touch = tap to expand, tap again to open =====
+const isTouch = window.matchMedia('(hover: none)').matches;
+const shards = document.querySelectorAll('.shard');
 
-lines.forEach((line) => {
-  line.style.transition = 'opacity 0.5s ease';
-  setTimeout(() => { line.style.opacity = '1'; }, delay);
-  setTimeout(() => { line.style.opacity = '0'; }, delay + stepTime - 150);
-  delay += stepTime;
-});
-
-setTimeout(() => {
-  overlay.style.transition = 'opacity 0.8s ease';
-  overlay.style.opacity = '0';
-  setTimeout(() => {
-    overlay.classList.add('done');
-    heroTitle.style.opacity = '1';
-    heroTitle.style.transform = 'translateY(0)';
-  }, 800);
-}, delay + 200);
-
-// ===== CLICKABLE SHARD CARDS =====
-// The shard-cta link only appears during the hover-expand animation, and its
-// position shifts as the flex-basis transitions. If the pointer ends up just
-// outside the shard mid-transition, the hover state (and the link with it)
-// collapses before the click registers. Making the whole shard clickable
-// removes that dependency on hitting a moving target precisely.
-document.querySelectorAll('.shard').forEach((shard) => {
+shards.forEach((shard) => {
   const link = shard.querySelector('.shard-cta');
   if (!link) return;
+  const go = () => { window.location.href = link.getAttribute('href'); };
+
   shard.addEventListener('click', (e) => {
-    if (e.target.closest('.shard-cta')) return; // let the real link handle its own click/right-click
-    window.location.href = link.getAttribute('href');
+    if (e.target.closest('.shard-cta')) return;
+    if (isTouch && !shard.classList.contains('is-open')) {
+      shards.forEach((s) => s.classList.remove('is-open'));
+      shard.classList.add('is-open');
+      return;
+    }
+    go();
+  });
+
+  shard.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter' && e.target === shard) go();
+  });
+});
+
+// ===== AUDIO: only one track plays at a time =====
+const players = document.querySelectorAll('audio');
+players.forEach((p) => {
+  p.addEventListener('play', () => {
+    players.forEach((other) => { if (other !== p) other.pause(); });
   });
 });
